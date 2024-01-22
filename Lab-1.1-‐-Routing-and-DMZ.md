@@ -15,8 +15,11 @@ I am running into an issue where I can not type in the login field. I wonder if 
 The virtual keyboard doesn't work. I am going to try and switch browsers to see if its an issue with chrome. 
 This did not fix my issue, instead my keyboard was scroll locked. It is now fixed.
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/cd542ed0-5b10-4285-9a40-431f1034ae6d)
-- assigning interface, setting descriptions
-![image](https://github.com/RigPig/SEC-350/assets/90580134/2b0ec501-cdd5-4847-8ddc-6e486b0f7152)
-![image](https://github.com/RigPig/SEC-350/assets/90580134/9835b098-ccd5-4ee7-b25f-cfb375ec9886)
+- assigning interface, setting descriptions 
+![image](https://github.com/RigPig/SEC-350/assets/90580134/4797525b-7061-4582-b433-a1f7029b8fca)
+
+
+
+
 
 
