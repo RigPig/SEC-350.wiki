@@ -9,7 +9,9 @@ Deliverable 1:  Using rw01's web browser, go to champlain.edu.  Take a screensho
 I will be using a VyOS firewall configuration.
 - Set the hostname 
 I am running into an issue where I can not type in the login field. I wonder if my keyboard is being detected in this VM.
+
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/78d63c96-1375-473c-9376-d88b95f5eb52)
+
 The virtual keyboard doesn't work. I am going to try and switch browsers to see if its an issue with chrome. 
 This did not fix my issue, instead my keyboard was scroll locked. It is now fixed.
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/cd542ed0-5b10-4285-9a40-431f1034ae6d)
