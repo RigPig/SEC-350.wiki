@@ -26,8 +26,22 @@ Deliverable 2.  Successfully ping google.com and provide a screenshot similar to
 Web01 is a Rocky Web Server that should be placed on the DMZ Network with the IP Address of 172.16.50.3/29.  I will ensure web01’s network adapter is on the SEC350-DMZ Network. I will start off with the usual, setting hostname IP, gateway and DNS. No problems here.
 
 4. Configuring fw01 for NAT and DNS Forwarding on fw01
-fw01 is not yet configured to translate IPs from the DMZ, I will fix this
+fw01 is not yet configured to translate IPs from the DMZ, I will fix this:
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/e5202582-1a3b-4c67-a3fe-35b1cc950d98)
+
+Deliverable 3:  Provide a screenshot of a successful ping from web01 to 8.8.8.8 followed by a failed DNS lookup for google.com
+![image](https://github.com/RigPig/SEC-350/assets/90580134/bd2696f0-5eb6-47a8-b6b6-63f59dcd5558)
+
+5. Configuring fw01 for DNS forwarding
+- I told fw1 to forward DNS requests from the DMZ interface with 'set service' commands and now I can ping to resolve DNS.
+Deliverable 4:  Submit a successful ping to google.com from web01, and make sure your hostname is correct as well.
+![image](https://github.com/RigPig/SEC-350/assets/90580134/93383d56-01ff-4d21-a2cc-cf93391d05db)
+
+6. Configuring log01
+- Same starting things here, I am setting hostname and IP
+Deliverable 5:  Submit a screenshot of your ifconfig followed by a successful ping to google.com from log01
+
+7. Configuring httpd on web01
 
 
 
