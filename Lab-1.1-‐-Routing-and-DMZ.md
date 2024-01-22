@@ -18,6 +18,19 @@ This did not fix my issue, instead my keyboard was scroll locked. It is now fixe
 - assigning interface, setting descriptions 
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/4797525b-7061-4582-b433-a1f7029b8fca)
 
+- My SEC350-WAN interface on fw01 needs to be informed on how to get out to the internet. I set the gateway and DNS server.
+Deliverable 2.  Successfully ping google.com and provide a screenshot similar to the one below.
+![image](https://github.com/RigPig/SEC-350/assets/90580134/bdd1d52f-b848-4a1a-bc67-cc929a76b3fc)
+
+3. Configuring web01
+Web01 is a Rocky Web Server that should be placed on the DMZ Network with the IP Address of 172.16.50.3/29.  I will ensure web01’s network adapter is on the SEC350-DMZ Network. I will start off with the usual, setting hostname IP, gateway and DNS. No problems here.
+
+4. Configuring fw01 for NAT and DNS Forwarding on fw01
+fw01 is not yet configured to translate IPs from the DMZ, I will fix this
+![image](https://github.com/RigPig/SEC-350/assets/90580134/e5202582-1a3b-4c67-a3fe-35b1cc950d98)
+
+
+
 
 
 
