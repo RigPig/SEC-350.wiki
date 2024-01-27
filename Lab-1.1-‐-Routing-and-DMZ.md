@@ -47,7 +47,7 @@ Deliverable 5:  Submit a screenshot of your ifconfig followed by a successful pi
 
 7. Configuring httpd on web01
 - I used the standard linux commands to install and enable an apache web server
-_sudo yum update_
+### _sudo yum update_
 _sudo yum install httpd_
 _sudo systemctl start httpd_
 _sudo systemctl enable httpd_
