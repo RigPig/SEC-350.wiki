@@ -46,10 +46,13 @@ Deliverable 5:  Submit a screenshot of your ifconfig followed by a successful pi
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/bc96f2c6-bc14-431e-b3d5-8ae98b185aff)
 
 7. Configuring httpd on web01
-- I used the standard linux commands to install and enable an apache web server
-### _sudo yum update_
+- I used the standard linux commands to install and enable an apache web server:
+ _sudo yum update_
+
 _sudo yum install httpd_
+
 _sudo systemctl start httpd_
+
 _sudo systemctl enable httpd_
 
 
