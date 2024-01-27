@@ -19,6 +19,7 @@ This did not fix my issue, instead my keyboard was scroll locked. It is now fixe
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/4797525b-7061-4582-b433-a1f7029b8fca)
 
 - My SEC350-WAN interface on fw01 needs to be informed on how to get out to the internet. I set the gateway and DNS server.
+
 Deliverable 2.  Successfully ping google.com and provide a screenshot similar to the one below.
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/bdd1d52f-b848-4a1a-bc67-cc929a76b3fc)
 
@@ -39,10 +40,17 @@ Deliverable 4:  Submit a successful ping to google.com from web01, and make sure
 
 6. Configuring log01
 - Same starting things here, I am setting hostname and IP
+
 Deliverable 5:  Submit a screenshot of your ifconfig followed by a successful ping to google.com from log01
 
-7. Configuring httpd on web01
+![image](https://github.com/RigPig/SEC-350/assets/90580134/bc96f2c6-bc14-431e-b3d5-8ae98b185aff)
 
+7. Configuring httpd on web01
+- I used the standard linux commands to install and enable an apache web server
+_sudo yum update_
+_sudo yum install httpd_
+_sudo systemctl start httpd_
+_sudo systemctl enable httpd_
 
 
 
