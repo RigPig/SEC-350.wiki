@@ -47,13 +47,15 @@ Deliverable 5:  Submit a screenshot of your ifconfig followed by a successful pi
 
 7. Configuring httpd on web01
 - I used the standard linux commands to install and enable an apache web server:
- _sudo yum update_
+_sudo yum update_
 
 _sudo yum install httpd_
 
 _sudo systemctl start httpd_
 
 _sudo systemctl enable httpd_
+8. Testing httpd on web01 from rw01
+- I need to tell rw01's default gateway that any address in my DMZ needs to route traffic to my firewall. I will set up a static route on rw01.
 
 
 
