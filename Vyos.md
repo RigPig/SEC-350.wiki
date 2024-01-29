@@ -19,4 +19,19 @@ I used this command to set the descriptions for all three interfaces. I also use
 
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/565b84a5-f250-4dc2-879e-846745fbed9e)
 
+### Setting the Gateway and DNS
+- My SEC-350WAN interface needed to be informed on how to get out to the internet. I set the default gateway and DNS server to the SEC-350-Gateway Firewall at 10.0.17.2.
+![image](https://github.com/RigPig/SEC-350/assets/90580134/2399b3e6-4eec-455a-8056-cbaba50e87e6)
+
+### Setting up NAT and DNS forwarding
+I need to be able to provide NAT services to the clients on my network. 
+![image](https://github.com/RigPig/SEC-350/assets/90580134/aa1945b4-94bf-4549-981e-5775d7a9302e)
+![image](https://github.com/RigPig/SEC-350/assets/90580134/d51dd3b2-2b1e-45bd-98b0-1441a432710a)
+
+In both these screenshots, I setup NAT and DNS forwarding for the clients on my network.
+
+### Conclusion
+The purpose of my VyOS system is to act as a router and firewall. It is facilitating segmentation of my LAN 
+
+
 
