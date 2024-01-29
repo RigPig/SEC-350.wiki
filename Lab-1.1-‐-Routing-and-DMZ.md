@@ -35,6 +35,7 @@ Deliverable 3:  Provide a screenshot of a successful ping from web01 to 8.8.8.8 
 
 5. Configuring fw01 for DNS forwarding
 - I told fw1 to forward DNS requests from the DMZ interface with 'set service' commands and now I can ping to resolve DNS.
+
 Deliverable 4:  Submit a successful ping to google.com from web01, and make sure your hostname is correct as well.
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/93383d56-01ff-4d21-a2cc-cf93391d05db)
 
