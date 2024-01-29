@@ -25,7 +25,11 @@ notice=syslog priority
 @=UDP, @@ means TCP, so we are only going to send UDP
 
 172.16.50.5=Remote Syslog Server
+I sent a syslog message on web01
+![image](https://github.com/RigPig/SEC-350/assets/90580134/35551d03-25c4-40a9-8c39-62fd1099fadd)
 
+And we can see it in log01's /var/log/messages file 
+![image](https://github.com/RigPig/SEC-350/assets/90580134/5ce7029d-a170-4b6c-80f3-032920257da1)
 
 
 
