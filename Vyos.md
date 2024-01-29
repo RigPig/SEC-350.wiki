@@ -31,7 +31,7 @@ I need to be able to provide NAT services to the clients on my network.
 In both these screenshots, I setup NAT and DNS forwarding for the clients on my network.
 
 ### Conclusion
-The purpose of my VyOS system is to act as a router and firewall. It is facilitating segmentation of my LAN 
+The purpose of my VyOS system is to act as a router and firewall. It is facilitating segmentation of my DMZ, LAN, and WAN interfaces. This setup has allowed the system to handle routing between the different network zones, with security policies and filters to protect my network. It performs NAT to hide my internal IPs from external networks, and forwards DNS queries from internal clients to external DNS servers. 
 
 
 
