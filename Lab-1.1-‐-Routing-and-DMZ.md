@@ -59,10 +59,26 @@ _sudo systemctl enable httpd_
 - I need to tell rw01's default gateway that any address in my DMZ needs to route traffic to my firewall. I will set up a static route on rw01.
 - I am running into an issue here. I can not access my apache web server setup on web01 from rw01. 
 - I have been trouble shooing for some time now. I verified with my group mate Nick, and my rw01 and web01 configs are correct. When I traceroute to the web server from rw01, I see IPs that I have not setup on any interfaces and do not understand why they are there.
+
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/52e9716a-9cdf-49aa-9118-636617ea9f88)
 
 What is this 192.168.4.252 address? Why am I directed this way when trying to access my web server?
 - I am going to check my fw01 interfaces with my group mate. He concurs that this interfaces, too, is setup perfectly. 
+- I found out the problem was my rw01s connection to the WAN interface. Once I restarted all of my VMs I can now access my webpage. 
+![image](https://github.com/RigPig/SEC-350/assets/90580134/6aa201bb-e80c-466c-bc8d-5737354322c2)
+
+9. Configuring rsyslog services on log01
+- I allowed UDP and TCP traffic on port 514 for prep. 
+
+![image](https://github.com/RigPig/SEC-350/assets/90580134/11733d11-61d7-4ea4-b086-8c98bfb9b979)
+
+I installed rsyslog on log01 and edited the /etc/rsyslog.conf file to be able to recieve syslog messages over ports 514.
+Once I restarted rsyslog on my logging server, I can see the test message I sent from web01 to log01.
+
+![image](https://github.com/RigPig/SEC-350/assets/90580134/fa1524d0-8d59-490a-b035-7c8290c8792f)
+
+Also, for future use, I am able to layer my SSH sessions. This in general makes use of my network easier. Here I am SSH'd from rw01 into web01, and then from web01 into log01.
+![image](https://github.com/RigPig/SEC-350/assets/90580134/71543756-3210-4ca8-8a11-31062242f89f)
 
 
 
