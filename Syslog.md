@@ -5,6 +5,7 @@ I allowed UDP and TCP traffic on port 514, the port for syslog traffic
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/da05dd2f-180c-466f-a3f9-c7f974b4b077)
 
 On Log01, I need to modify the rsyslog config file to recieve syslog messages over the ports I just opened on my firewall. 
+
 - sudo vi /etc/rsyslog.conf
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/922d1448-f5e1-4d7a-b8e7-390baecdd7ed)
 
