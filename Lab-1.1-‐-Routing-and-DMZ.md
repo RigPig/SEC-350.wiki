@@ -44,7 +44,7 @@ Deliverable 4:  Submit a successful ping to google.com from web01, and make sure
 
 Deliverable 5:  Submit a screenshot of your ifconfig followed by a successful ping to google.com from log01
 
-![image](https://github.com/RigPig/SEC-350/assets/90580134/bc96f2c6-bc14-431e-b3d5-8ae98b185aff)
+![image](https://github.com/RigPig/SEC-350/assets/90580134/ab53081e-a78c-4ec6-be42-417f99b17152)
 
 7. Configuring httpd on web01
 - I used the standard linux commands to install and enable an apache web server:
