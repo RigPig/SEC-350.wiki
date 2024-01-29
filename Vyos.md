@@ -9,3 +9,6 @@ It has three network adapters because my LAN, DNZ and WAN need to be able to fil
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/186a24d1-5994-4b2e-82d1-c67643a1546f)
 
 ### Setting the Hostname
+VyOS requires you to enter the 'configure' state to make config changes to the system. I entered this mode to set the hostname, and for all steps going forward.
+![image](https://github.com/RigPig/SEC-350/assets/90580134/0afe606a-963c-48aa-bed9-313827ef2619)
+
