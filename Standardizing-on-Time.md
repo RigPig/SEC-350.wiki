@@ -1,6 +1,6 @@
 ### I have setup a [Syslog](https://github.com/RigPig/SEC-350/wiki/Syslog) server on my log01 machine and configured the client on my web01 machine. In logs across all of our systems, time is not consistent. None of my systems record the time zone within the syslog entry. If the time parameters are not consistent across all the devices on an enterprises system, developing a sound timeline for events spanning multiple log sources and time zones is made more difficult. 
 
-1. RW01
+1. Changing the rsyslog.conf files
 This screenshot demonstrates what I am talking about:
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/f452606f-d4a6-4095-a6a5-17b1bc20a01c)
 
