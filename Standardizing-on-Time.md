@@ -5,8 +5,8 @@ This screenshot demonstrates what I am talking about:
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/f452606f-d4a6-4095-a6a5-17b1bc20a01c)
 
 The log entry that would be forwarded to my log server has no indication of the year or time zone.
-
 In 'rsyslog.conf', commenting out this line:
+
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/b4dd8faa-7dd0-45e0-b648-a8a2f3fd8964)
 
 to use precision timestamps. 
