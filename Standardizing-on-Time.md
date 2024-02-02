@@ -25,6 +25,13 @@ It may be important to note the difference in editing time settings for logs in 
 
 Ubuntu relies on the system's time settings to ensure accurate time stamps in logs. This is configured via systemd.
 
+**Rocky Linux**
+
+Similar to Ubuntu, Rocky Linux log time stamps depend on the system's time configuration set through systemd
+
+**Enhancing Log Time Stamps**
+[Network Time Protocol](https://www.techtarget.com/searchnetworking/definition/Network-Time-Protocol)
+
 
 
 
