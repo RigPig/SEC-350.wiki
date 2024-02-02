@@ -18,4 +18,8 @@ I edited the rsyslog.conf file in web01 and log01 so their logs are also more pr
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/9678f67a-f0d6-4609-8cc9-103d75ea9319)
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/4904054c-c086-486a-ba24-9d6e7cd91092)
 
+2. Changing the time settings for various operating system logs
+It may be important to note the difference in editing time settings for logs in different operating systems. For example, Log01 is on CentOS 7. The line looked slightly different:
+![image](https://github.com/RigPig/SEC-350/assets/90580134/fb8d0be8-dfa8-4eca-a931-642b5fccffda)
+
 
