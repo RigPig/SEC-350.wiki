@@ -1,1 +1,1 @@
-### 
+### I have setup [https://github.com/RigPig/SEC-350/wiki/Syslog](Syslog)
