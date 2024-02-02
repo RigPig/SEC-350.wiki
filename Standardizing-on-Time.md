@@ -21,7 +21,10 @@ I edited the rsyslog.conf file in web01 and log01 so their logs are also more pr
 2. Changing the time settings for various operating system logs
 It may be important to note the difference in editing time settings for logs in different operating systems.
 
-## adasd
+**ubuntu******
+Ubuntu relies on the system's time settings to ensure accurate time stamps in logs. This is configured via systemd.
+
+
 
 
 
