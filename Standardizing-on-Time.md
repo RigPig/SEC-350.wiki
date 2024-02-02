@@ -13,3 +13,8 @@ makes rsyslog use precision timestamps.
 We can see the difference now.
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/bb786f13-2835-49c3-9116-90acac600f16)
 
+I edited the rsyslog.conf file in web01 and log01 so their logs are also more precise. 
+![image](https://github.com/RigPig/SEC-350/assets/90580134/9678f67a-f0d6-4609-8cc9-103d75ea9319)
+![image](https://github.com/RigPig/SEC-350/assets/90580134/4904054c-c086-486a-ba24-9d6e7cd91092)
+
+
