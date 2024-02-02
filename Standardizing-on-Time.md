@@ -9,4 +9,4 @@ In 'rsyslog.conf', commenting out this line:
 
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/b4dd8faa-7dd0-45e0-b648-a8a2f3fd8964)
 
-to use precision timestamps. 
+makes rsyslog use precision timestamps.
