@@ -7,6 +7,9 @@
 - I changed the default root password and added a named sudo user for myself
 - on fw01, I added NAT source rules for my LAN. In vyos:
 `set nat source rule 11 description`
+
 `set nat source rule 11 outbound-interface eth0`
+
 `set nat source rule 11 source address 172.16.150.0/24`
+
 `set nat source rule 11 translation address masquerade`
