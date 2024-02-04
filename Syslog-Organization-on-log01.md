@@ -6,6 +6,7 @@
 **An xubuntu system that I will use to simplify remote management**
 - I changed the default root password and added a named sudo user for myself
 - on fw01, I added NAT source rules for my LAN. In vyos:
+
 `set nat source rule 11 description`
 
 `set nat source rule 11 outbound-interface eth0`
