@@ -25,4 +25,14 @@ In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to
 
 ***
 ### Web01 log authorization events 
+- modify the sec350.conf file and wrote the line `authpriv.* @172.16.50.5`
+- I failed an ssh attempt into web01, in log01s logs we can see the rule in action
+![image](https://github.com/RigPig/SEC-350/assets/90580134/dfd9b699-d776-4076-8608-d7859e3b3116)
+
+***
+### Fw01 log authorization events
+- `set system syslog host 172.16.50.5 facility authpriv level info` 
+- enter invalid logins via ssh
+- we can see the failed login attempts in log01
+![image](https://github.com/RigPig/SEC-350/assets/90580134/f8b41457-52b1-49c6-88ed-ae5d4c151f45)
 
