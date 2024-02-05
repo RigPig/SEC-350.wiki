@@ -17,3 +17,7 @@ In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to
 
 `ssh-copy-id user@ip`
 
+***
+
+
+
