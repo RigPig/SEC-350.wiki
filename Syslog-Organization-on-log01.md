@@ -23,3 +23,6 @@ In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to
 - /etc/rsyslog.d `wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf`
 - restart rsyslog 
 
+***
+### Web01 log authorization events 
+
