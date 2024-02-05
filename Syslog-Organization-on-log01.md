@@ -47,3 +47,9 @@ In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to
 `commit`
 
 `save`
+-Logging Authpriv Messages on Linux Systems
+ensure that the rsyslog configuration file comtains a line like
+
+`authpriv.*    /var/log/auth.log`
+
+This line instructs rsyslog to log authpriv messages to /var/log/auth.log. After making changes to the rsyslog configuration, restart the rsyslog service
