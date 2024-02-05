@@ -5,7 +5,7 @@
 
 **An xubuntu system that I will use to simplify remote management**
 - I changed the default root password and added a named sudo user for myself, changed hostname
-- on fw01, I added NAT source rules and additional DNS forwarding entries
+- on fw01, I added NAT source rules so LAN devices can communicate with DMZ devices
 
 In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to my DMZ, and my DMZ to my LAN. 
  - I also added DNS forwarding to listen on both interfaces facing my DMZ and LAN
