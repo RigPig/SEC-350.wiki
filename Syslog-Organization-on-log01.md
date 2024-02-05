@@ -4,7 +4,7 @@
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/14acbeb6-d590-48d6-9a24-251398233d0b)
 
 **An xubuntu system that I will use to simplify remote management**
-- I changed the default root password and added a named sudo user for myself
+- I changed the default root password and added a named sudo user for myself, changed hostname
 - on fw01, I added NAT source rules and additional DNS forwarding entries
 
 In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to my DMZ, and my DMZ to my LAN. 
