@@ -14,3 +14,6 @@
 `set nat source rule 11 source address 172.16.150.0/24`
 
 `set nat source rule 11 translation address masquerade`
+- I also added DNS forwarding to take the new listening address as well as the allowed LAN ip's
+![image](https://github.com/RigPig/SEC-350/assets/90580134/fdb3aa9f-7dff-4c03-a2d9-4267a91bf540)
+
