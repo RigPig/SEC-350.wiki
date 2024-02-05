@@ -36,3 +36,11 @@ In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to
 - we can see the failed login attempts in log01
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/f8b41457-52b1-49c6-88ed-ae5d4c151f45)
 
+***
+### Misc
+- to change a vyos password
+`configure`
+
+`set system login user [username] authentication plaintext-password [password]`
+`commit`
+`save`
