@@ -8,7 +8,7 @@
 - on fw01, I added NAT source rules and additional DNS forwarding entries
 
 In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to my DMZ, and my DMZ to my LAN. 
- - I also added DNS forwarding to take the new listening address as well as the allowed LAN ip's
+ - I also added DNS forwarding to listen on both interfaces facing my DMZ and LAN
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/9614b42d-5223-4bcb-a441-0da023463324)
 
 
