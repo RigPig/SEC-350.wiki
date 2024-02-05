@@ -39,6 +39,7 @@ In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to
 ***
 ### Misc
 - to change a vyos password
+
 `configure`
 
 `set system login user [username] authentication plaintext-password [password]`
