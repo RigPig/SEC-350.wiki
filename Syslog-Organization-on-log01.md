@@ -67,6 +67,8 @@ Understanding the impact of the NAT and DNS forwarding rules from the beginning 
 
 In this lab, I was having trouble thinking of the NAT rules to configure and what DNS forwarding rules to set. I had to walk myself through it step by step. What DNS forwarding and NAT is actually doing, and connecting the dots between the commands to visually understanding it. In concept, after working it out visually, it is rather simple, but I still had to do it to fully understand.
 
+Before I fully walked myself through the NAT rules, I had implemented NAT rules between my LAN and DMZ, thinking they needed some sort of network translation to communicate with each other. When I stopped and thought about what NAT's purpose actually serves, I went back and removed these arbitrary NAT rules from my configuration. 
+
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/1de2b8ce-6ce1-4549-bd79-3f740a6c65d3)
 
 
