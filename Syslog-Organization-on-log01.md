@@ -19,5 +19,7 @@ In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to
 
 ***
 ### Log organization 
-
+- edit the rsyslog.conf file and comment out the UDP and  TCP rules so a custom file can be added
+- /etc/rsyslog.d `wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf`
+- restart rsyslog 
 
