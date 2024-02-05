@@ -62,7 +62,7 @@ in configure mode,
 ***
 ### Reflections
 Understanding the impact of the NAT and DNS forwarding rules from the beginning of the lab was very insightful. I had to look at a visual to understand what I was actually doing to my network. After lab 1, I had setup NAT (in red) and DNS forwarding (in blue) for my DMZ to my WAN. After lab 1, devices in my DMZ could communicate with hosts on the internet, and DNS requests from devices in my DMZ are forwarded to DNS servers on the WAN side of my network. 
-![image](https://github.com/RigPig/SEC-350/assets/90580134/e331e585-7e04-4897-84a4-8f01258941ee)
+![image](https://github.com/RigPig/SEC-350/assets/90580134/8fa8d9d0-892b-4396-b555-0b2cec885fa4)
 
 
 In this lab, 
