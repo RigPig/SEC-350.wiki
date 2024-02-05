@@ -12,6 +12,7 @@ In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/bd306d30-5de4-4e0a-b4e5-b23ee76a7d73)
 
 - With devices in my DMZ and LAN being able to talk to eachother, I SSH from mgmt01 to log01. I made an RSA key pair to make this process more secure.
+
 `ssh-keygen -t rsa` - makes the key pair
 `ssh-copy-id user@ip`
 
