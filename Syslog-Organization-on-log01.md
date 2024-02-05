@@ -8,8 +8,8 @@
 - on fw01, I added NAT source rules so LAN devices can communicate with DMZ devices
 
 In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to my DMZ, and my DMZ to my LAN. 
- - I also added DNS forwarding to listen on both interfaces facing my DMZ and LAN
-![image](https://github.com/RigPig/SEC-350/assets/90580134/9614b42d-5223-4bcb-a441-0da023463324)
+ - I also added DNS forwarding to listen on both interfaces facing my DMZ and LAN, allowing traffic from the DMZ and LAN
+![image](https://github.com/RigPig/SEC-350/assets/90580134/bd306d30-5de4-4e0a-b4e5-b23ee76a7d73)
 
 
 
