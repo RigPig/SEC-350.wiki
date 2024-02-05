@@ -55,3 +55,10 @@ ensure that the rsyslog configuration file comtains a line like
 `authpriv.*    /var/log/auth.log`
 
 This line instructs rsyslog to log authpriv messages to /var/log/auth.log. After making changes to the rsyslog configuration, restart the rsyslog service
+
+-Forwarding Authentication Events from VyOS to a Remote Syslog Server 
+in configure mode,
+`set system syslog host <remote_server_ip> facility all level debug`
+
+
+
