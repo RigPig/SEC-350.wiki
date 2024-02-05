@@ -5,15 +5,10 @@
 
 **An xubuntu system that I will use to simplify remote management**
 - I changed the default root password and added a named sudo user for myself
-- on fw01, I added NAT source rules for my LAN. In vyos:
+- on fw01, I added NAT source rules and additional DNS forwarding entries
+In total now, I have NAT rules for my DMZ to my WAN, my LAN to my WAN, my LAN to my DMZ, and my DMZ to my LAN. 
+ - I also added DNS forwarding to take the new listening address as well as the allowed LAN ip's
+![image](https://github.com/RigPig/SEC-350/assets/90580134/9614b42d-5223-4bcb-a441-0da023463324)
 
-`set nat source rule 11 description`
-
-`set nat source rule 11 outbound-interface eth0`
-
-`set nat source rule 11 source address 172.16.150.0/24`
-
-`set nat source rule 11 translation address masquerade`
-- I also added DNS forwarding to take the new listening address as well as the allowed LAN ip's
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/fdb3aa9f-7dff-4c03-a2d9-4267a91bf540)
 
