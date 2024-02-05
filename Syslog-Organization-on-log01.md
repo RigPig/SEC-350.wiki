@@ -61,11 +61,13 @@ in configure mode,
 `set system syslog host <remote_server_ip> facility all level debug`
 ***
 ### Reflections
-Understanding the impact of the NAT and DNS forwarding rules from the beginning of the lab was very insightful. I had to look at a visual to understand what I was actually doing to my network. After lab 1, I had setup NAT (in red) and DNS forwarding (in blue) for my DMZ to my WAN. After lab 1, devices in my DMZ could communicate with hosts on the internet, and DNS requests from devices in my DMZ are forwarded to DNS servers on the WAN side of my network. 
+Understanding the impact of the NAT and DNS forwarding rules from the beginning of the lab was very insightful. I had to look at a visual to understand what I was actually doing to my network. In lab 1, I had setup NAT (in red) and DNS forwarding for my DMZ to my WAN. After lab 1, devices in my DMZ could communicate with hosts on the internet, and DNS requests from devices in my DMZ can be forwarded outward. 
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/8fa8d9d0-892b-4396-b555-0b2cec885fa4)
 
 
-In this lab, 
+In this lab, I was having trouble thinking of the NAT rules to configure and what DNS forwarding rules to set. I had to walk myself through it step by step. What DNS forwarding and NAT is actually doing, and connecting the dots between the commands to visually understanding it. In concept, after working it out visually, it is rather simple, but I still had to do it to fully understand.
+![image](https://github.com/RigPig/SEC-350/assets/90580134/1de2b8ce-6ce1-4549-bd79-3f740a6c65d3)
+
 
 
 
