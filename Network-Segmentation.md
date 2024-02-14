@@ -27,5 +27,5 @@ now my mgmt subnet can escape
 - Windows server on my management segment
 - Set IP, Netmask, Gateway, DNS, hostname, added named admin user
 ***
-### Configuring [RIP](https://github.com/RigPig/NET-150-Tech-Journal/wiki/Lab-10-1-Packet-Tracer---RIP-Lab)
+### Configuring [RIP](https://github.com/RigPig/NET-150-Tech-Journal/wiki/Lab-10-1-Packet-Tracer---RIP-Lab) on FW1 and FW-MGMT
 
