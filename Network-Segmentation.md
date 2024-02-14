@@ -27,5 +27,10 @@ now my mgmt subnet can escape
 - Windows server on my management segment
 - Set IP, Netmask, Gateway, DNS, hostname, added named admin user
 ***
-### Configuring [RIP](https://github.com/RigPig/NET-150-Tech-Journal/wiki/Lab-10-1-Packet-Tracer---RIP-Lab) on FW1 and FW-MGMT
+### Configuring [RIP](https://github.com/RigPig/NET-150-Tech-Journal/wiki/Lab-10-1-Packet-Tracer---RIP-Lab) on fw1 and fw-mgmt
+- I could set up NAT rules on fw-mgmt, but configuring RIP is easier overall
+- on fw01 I enabled RIP on LAN interface, advertising my DMZ segment
+`set protocols rip interface eth2`
+`set protocols rip network 172.16.50.0/29`
+
 
