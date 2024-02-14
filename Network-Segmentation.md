@@ -20,7 +20,8 @@ I followed my [vyos](https://github.com/RigPig/SEC-350/wiki/Vyos) configuration 
 - set the next-hop  
 - set dns forwarding rules 
 - set dns name server interface 
-***### mgmt02 configuration
+***
+### mgmt02 configuration
 - Windows server on my management segment
 - Set IP, Netmask, Gateway, DNS, hostname, added named admin user
 ***
