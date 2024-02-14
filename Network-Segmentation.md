@@ -20,6 +20,6 @@ I followed my [vyos](https://github.com/RigPig/SEC-350/wiki/Vyos) configuration 
 - set the next-hop for [rip](https://github.com/RigPig/NET-150-Tech-Journal/wiki/Lab-10-1-Packet-Tracer---RIP-Lab) routing to do its thing 
 - set dns forwarding rules 
 - set dns name server interface 
-now, my network is configured as something like this
+now my mgmt subnet can escape
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/522e91f3-c47d-4e4a-bc04-28f163689c67)
 
