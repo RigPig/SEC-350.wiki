@@ -36,5 +36,5 @@ I followed my [vyos](https://github.com/RigPig/SEC-350/wiki/Vyos) configuration 
 
 `set protocols rip interface eth0`
 `set protocols rip network 172.16.200.0/28`
-- now after setting up fw-mgmt with its interfaces, rip protocols, dns forwarding services, and system name server, and next hop, devices in my mgmt networks segment have a path outward.
+- now after setting up fw-mgmt with its interfaces, rip protocols, dns forwarding services, system name server, and next hop, devices in my mgmt networks segment have a path outward.
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/522e91f3-c47d-4e4a-bc04-28f163689c67)
