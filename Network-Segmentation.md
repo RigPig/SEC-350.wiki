@@ -20,10 +20,7 @@ I followed my [vyos](https://github.com/RigPig/SEC-350/wiki/Vyos) configuration 
 - set the next-hop  
 - set dns forwarding rules 
 - set dns name server interface 
-now my mgmt subnet can escape
-![image](https://github.com/RigPig/SEC-350/assets/90580134/522e91f3-c47d-4e4a-bc04-28f163689c67)
-***
-### mgmt02 configuration
+***### mgmt02 configuration
 - Windows server on my management segment
 - Set IP, Netmask, Gateway, DNS, hostname, added named admin user
 ***
