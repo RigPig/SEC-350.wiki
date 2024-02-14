@@ -24,3 +24,9 @@ now my mgmt subnet can escape
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/522e91f3-c47d-4e4a-bc04-28f163689c67)
 ***
 ### mgmt02 configuration
+
+***
+
+# Problem during lab: connectivity from mgmt01
+- As I started configuring mgmt02, I noticed that mgmt01 had lost all connectivity to the gateway and wks01, but wks01 and the gateway can reach mgmt01. 
+- My first thought was that a NAT rule was the problem. This doesn't make sense because wks01, a device on the same subnet in the same LAN, can reach the outside. Restarting all devices did not fix the problem. I am going to continue troubleshooting 
