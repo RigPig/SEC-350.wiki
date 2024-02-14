@@ -35,6 +35,7 @@ now my mgmt subnet can escape
 `set protocols rip network 172.16.50.0/29`
 
 - on fw-mgmt, I enabled RIP on LAN interface, advertising my MGMT segment
+
 `set protocols rip interface eth0`
 `set protocols rip network 172.16.200.0/28`
 
