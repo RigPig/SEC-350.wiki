@@ -41,6 +41,7 @@ I followed my [vyos](https://github.com/RigPig/SEC-350/wiki/Vyos) configuration 
 ***
 ### Configuring wazuh server
 - ubuntu server on mgmt network segment
+
 **netplan**
 Netplan is a utility for configuring network interfaces on modern Linux distributions, particularly those based on Ubuntu. Netplan configuration files use YAML syntax, which is sensitive to indentation
 
