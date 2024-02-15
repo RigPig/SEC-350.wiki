@@ -53,5 +53,6 @@ Since I am decommissioning log01 and replacing it with this new wazuh server, fw
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/a1487008-8cde-4602-b79a-288458e391f8)
 
 -removing syslog host from fw01
+
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/e0babc16-2c22-4ee6-afe4-1356fd782f89)
 
