@@ -38,3 +38,10 @@ I followed my [vyos](https://github.com/RigPig/SEC-350/wiki/Vyos) configuration 
 `set protocols rip network 172.16.200.0/28`
 - now after setting up fw-mgmt with its interfaces, rip protocols, dns forwarding services, system name server, and next hop, devices in my mgmt networks segment have a path outward.
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/522e91f3-c47d-4e4a-bc04-28f163689c67)
+***
+### Configuring wazuh server
+- ubuntu server on mgmt network segment
+**netplan**
+Netplan is a utility for configuring network interfaces on modern Linux distributions, particularly those based on Ubuntu. Netplan configuration files use YAML syntax, which is sensitive to indentation
+![image](https://github.com/RigPig/SEC-350/assets/90580134/9f213b3c-0f8c-42aa-b657-98fdec13a93c)
+
