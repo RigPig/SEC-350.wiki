@@ -39,6 +39,7 @@ Step 2: Allow http inbound
 
 step 3: Allowing connections back out
 - Communication is allowed in, but is stopped by the DMZ-to-WAN firewall on the way out. We change that.
+
 `set firewall name DMZ-to-WAN rule 1 action accept`
 
 `set firewall name DMZ-to-WAN rule 1 established enable`
