@@ -26,6 +26,7 @@ Step 1: WAN and DMZ firewalls
 - Assigning Firewalls to Zones
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/e3b7c403-a378-4edf-87e4-eb8de1bb632f)
 Step 2: Allow http inbound
+
 `set firewall name WAN-to-DMZ rule 10 action accept`
 
 `set firewall name WAN-to-DMZ rule 10 description "allow HTTP from WAN to DMZ"`
