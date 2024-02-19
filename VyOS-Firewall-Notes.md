@@ -25,7 +25,6 @@ Step 1: WAN and DMZ firewalls
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/58ff9546-484d-4d28-b5da-0f865a878e9a)
 - Assigning Firewalls to Zones
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/e3b7c403-a378-4edf-87e4-eb8de1bb632f)
-
-
+Step 2: Allow http inbound
 
 
