@@ -11,4 +11,10 @@ Objective: Configuring network firewalls to manage and secure traffic between va
 2. WAN and DMZ firewalls, establish strict control over traffic
 3. HTTP traffic management, allowing HTTP traffic from WAN to DMZ, specifically to web01.
 4. Established Connections Management, firewall rules are adjusted to support responsive web services
-5. DMZ and LAN traffic firewalls to manage traffic between both zones
+
+ DMZ and LAN traffic firewalls:
+1. zone creation and interface assignment
+2. LAN to MGMT traffic rules
+3. MGMT to LAN traffic rules
+
+
