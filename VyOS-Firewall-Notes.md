@@ -35,3 +35,5 @@ Step 2: Allow http inbound
 
 `set firewall name WAN-to-DMZ rule 10 destination port 80 `
 
+`set firewall name WAN-to-DMZ rule 10 protocol tcp`
+
