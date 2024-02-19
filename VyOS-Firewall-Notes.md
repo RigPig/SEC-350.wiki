@@ -17,4 +17,15 @@ Objective: Configuring network firewalls to manage and secure traffic between va
 2. LAN to MGMT traffic rules
 3. MGMT to LAN traffic rules
 
+***
+### Configuring fw01
+- create and link firewall zones to interfaces (eth0, eth1, eth2)
+![image](https://github.com/RigPig/SEC-350/assets/90580134/65f970ba-66ec-4eca-b0eb-f74b4fd574af)
+- WAN and DMZ firewalls
+![image](https://github.com/RigPig/SEC-350/assets/90580134/58ff9546-484d-4d28-b5da-0f865a878e9a)
+- Assigning Firewalls to Zones
+![image](https://github.com/RigPig/SEC-350/assets/90580134/e3b7c403-a378-4edf-87e4-eb8de1bb632f)
+
+
+
 
