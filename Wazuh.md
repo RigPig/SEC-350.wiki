@@ -1,6 +1,7 @@
 Wazuh is an open-source security monitoring platform that helps organizations detect and respond to security threats across their IT infrastructure. It provides an extensive set of features for threat detection, log analysis, intrusion detection, vulnerability detection, and compliance management.
 
 I will be installing wazuh on a designated VM
+
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/20553e9d-f151-4dc8-a8ca-eec3046548bb)
 
 ### Wazuh Install
