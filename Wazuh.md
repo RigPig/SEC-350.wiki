@@ -25,5 +25,6 @@ With the agent installed, the agents tab back in the wazuh dashboard should now 
 
 ### Agent Files
 - Located /var/ossec/etc/shared 
+
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/e2a02e1d-368d-470f-8135-051d7c1107a0)
 
