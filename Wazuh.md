@@ -20,3 +20,10 @@ I will be installing wazuh on a designated VM
 `sudo systmectl deamon-reload
 sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent`
+
+With the agent installed, the agents tab back in the wazuh dashboard should now be populated, showing that wazuh is monitoring the device.
+
+### Agent Files
+- Located /var/ossec/etc/shared 
+![image](https://github.com/RigPig/SEC-350/assets/90580134/e2a02e1d-368d-470f-8135-051d7c1107a0)
+
