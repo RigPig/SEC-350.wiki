@@ -15,3 +15,5 @@
 `set protocols rip interface eth0`
 
 `set protocols rip network '172.16.200.0/28'`
+***
+### Firewall Zones creation
