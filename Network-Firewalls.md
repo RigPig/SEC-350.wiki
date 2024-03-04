@@ -31,3 +31,7 @@
 `set firewall name <NETWORK-NAME>-to-<NETWORK-NAME-2> rule 10 destination port '1514-1515'`
 
 `set firewall name <NETWORK-NAME>-to-<NETWORK-NAME-2> rule 10 protocol 'tcp'`
+***
+### Debugging and troubleshooting
+- Double check that the commands are spelled correctly and on the correct firewalls
+- traceroute icmp packets between the segmented networks can help determine which rule is misconfigured
