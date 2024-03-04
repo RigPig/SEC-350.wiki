@@ -14,9 +14,14 @@
 
 `set protocols rip interface eth0`
 
+***
+
+
 `set protocols rip network '172.16.200.0/28'`
 ***
 ### Firewall Zones Creation, assigning zone to adapter
 `set zone-policy zone 'Name of zone' firewall name 'name of firewall'`
 
 `set zone-policy zone 'name of zone' interface 'name of interface'`
+***
+### Firewall rule creation
