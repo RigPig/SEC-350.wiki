@@ -1,0 +1,2 @@
+### Updating VyOS
+New system images can be added using the `add system image` command. The command will extract the chosen image and will prompt you to use the current system configuration and SSH security keys, allowing for the new image to boot using the current configuration.
