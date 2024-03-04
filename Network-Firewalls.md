@@ -22,3 +22,12 @@
 `set zone-policy zone 'name of zone' interface 'name of interface'`
 ***
 ### Firewall rule creation
+`set firewall name <NETWORK-NAME>-to-<NETWORK-NAME-2> rule 10 action 'accept'`
+
+`set firewall name <NETWORK-NAME>-to-<NETWORK-NAME-2> rule 10 description 'wazuh agent communications with wazuh'`
+
+`set firewall name <NETWORK-NAME>-to-<NETWORK-NAME-2> rule 10 destination address '172.16.200.10'`
+
+`set firewall name <NETWORK-NAME>-to-<NETWORK-NAME-2> rule 10 destination port '1514-1515'`
+
+`set firewall name <NETWORK-NAME>-to-<NETWORK-NAME-2> rule 10 protocol 'tcp'`
