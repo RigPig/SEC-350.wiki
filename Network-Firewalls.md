@@ -4,10 +4,12 @@
 - Use this command to install a new system image. You can reach the image from the web (http://, https://) or from your local system, e.g. /tmp/vyos-1.2.3-amd64.iso.
 ### Configuring RIP 
 - Enable RIP on eth2(LAN) and advertise the DMZ Network on fw01
+
 `set protocols rip interface eth2`
 
 `set protocols rip network 172.16.50.0/29`
 - Enable RIP on eth0(LAN) and advertise the MGMT network on fw-mgmt
+
 `set protocols rip interface eth0`
 
 `set protocols rip network '172.16.200.0/28'`
