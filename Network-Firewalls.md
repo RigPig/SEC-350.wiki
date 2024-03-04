@@ -35,3 +35,4 @@
 ### Debugging and troubleshooting
 - Double check that the commands are spelled correctly and on the correct firewalls
 - traceroute icmp packets between the segmented networks can help determine which rule is misconfigured
+[dd](https://github.com/RigPig/SEC-350/blob/main/fw01-config.week4.txt)
