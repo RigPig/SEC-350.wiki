@@ -37,3 +37,4 @@
 - traceroute icmp packets between the segmented networks can help determine which rule is misconfigured
 
 [fw01 config commands](https://github.com/RigPig/SEC-350/blob/main/fw01-config.week4.txt)
+[fw01-mgmt config commands](https://github.com/RigPig/SEC-350/blob/main/fw-mgmt.week4.txt) 
