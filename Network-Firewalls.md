@@ -18,4 +18,5 @@
 ***
 ### Firewall Zones Creation, assigning zone to adapter
 `set zone-policy zone 'Name of zone' firewall name 'name of firewall'`
+
 `set zone-policy zone 'name of zone' interface 'name of interface'`
