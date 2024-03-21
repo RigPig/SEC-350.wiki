@@ -14,7 +14,9 @@ Install mod_security + php:
 ### Troubleshooting rw01 device unable to communicate with web01
 Process: on rw01, curling http://172.16.50.3 and ping returned nothing. 
 - Made sure web01's internal firewall allowed traffic
-- Tinkered with WAN-to-DMZ firewall. It looked like this: 
-![image](https://github.com/RigPig/SEC-350/assets/90580134/d70277d1-8e5e-441a-a0e1-d7f9d3ecd422)
+- Tinkered with WAN-to-DMZ firewall. It looked like the screenshot above.
+- Removed state established enable from rule 1. This solved the problem. 
+- Thinking about the solution, I need to remind myself what this is specifying. With state established enabled, only packets from established connections would be accepted. Since I am trying to establish a connection with rw01 and web01, the packets were dropped.
+
 
 
