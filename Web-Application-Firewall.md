@@ -19,4 +19,4 @@ Process: on rw01, curling http://172.16.50.3 and ping returned nothing.
 - Thinking about the solution, I need to remind myself what this is specifying. With state established enabled, only packets from established connections would be accepted. Since I am trying to establish a connection with rw01 and web01, the packets were dropped.
 
 
-
+This lad was a very good reminder of when I used mod_security [last year](https://github.com/RigPig/Personal-Learning/wiki/Testing-Mod_Security-protection-against-XSS-attack-and-a-Directory-Traversal-Attack) to test XSS attacks on a web server.
