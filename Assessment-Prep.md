@@ -33,3 +33,8 @@ My router / firewall connecting my network segments to WAN has been removed, my 
 ## ngnix setup
 - network config via /etc/netplan:
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/fa0ed701-0a51-480b-a54f-f4deea5295cc)
+
+- download ngnix server 
+
+`sudo apt update`
+`sudo apt install nginx`
