@@ -23,3 +23,7 @@ My router / firewall connecting my network segments to WAN has been removed, my 
 - Set firewall rules
 
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/d76f4d03-a131-400c-9a28-1b51bc303290)
+
+- Set zone policies
+
+![image](https://github.com/RigPig/SEC-350/assets/90580134/12d72988-6caf-4c0d-8be6-98473c99d902)
