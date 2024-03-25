@@ -18,4 +18,5 @@ My router / firewall connecting my network segments to WAN has been removed, my 
 `set protocols rip network '172.16.50.0/29'`
 
 - Set firewall rules
+
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/d76f4d03-a131-400c-9a28-1b51bc303290)
