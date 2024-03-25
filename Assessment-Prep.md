@@ -16,6 +16,7 @@ My router / firewall connecting my network segments to WAN has been removed, my 
 
 - Set rip routing
 `set protocols rip interface eth2`
+
 `set protocols rip network '172.16.50.0/29'`
 
 - Set firewall rules
