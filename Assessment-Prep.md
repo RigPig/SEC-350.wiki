@@ -27,3 +27,9 @@ My router / firewall connecting my network segments to WAN has been removed, my 
 - Set zone policies
 
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/12d72988-6caf-4c0d-8be6-98473c99d902)
+
+***
+
+## ngnix setup
+- network config via /etc/netplan:
+![image](https://github.com/RigPig/SEC-350/assets/90580134/fa0ed701-0a51-480b-a54f-f4deea5295cc)
