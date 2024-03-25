@@ -5,9 +5,11 @@ My router / firewall connecting my network segments to WAN has been removed, my 
 ### VYos - set interfaces
 - [Set the hostname, interface descriptions, and IP / masks](https://github.com/RigPig/SEC-350/wiki/Vyos)
 - Set NAT rules
+
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/598118f6-22e6-4754-9537-57ca07757f5e)
 
 - Set DNS forwarding, name-server, ssh listen address
+
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/054cd5a4-be94-4f2c-8b9a-6ee7e7f87c07)
 ``
 
