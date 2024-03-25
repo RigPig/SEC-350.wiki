@@ -13,3 +13,6 @@ My router / firewall connecting my network segments to WAN has been removed, my 
 ![image](https://github.com/RigPig/SEC-350/assets/90580134/054cd5a4-be94-4f2c-8b9a-6ee7e7f87c07)
 `set system name-server '10.0.17.2'`
 
+- SET rip routing
+`set protocols rip interface eth2`
+`set protocols rip network '172.16.50.0/29'`
