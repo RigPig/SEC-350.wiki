@@ -38,3 +38,8 @@ My router / firewall connecting my network segments to WAN has been removed, my 
 
 `sudo apt update`
 `sudo apt install nginx`
+
+- Remove a rule so mgmt can access nginx web server
+
+![image](https://github.com/RigPig/SEC-350/assets/90580134/997544bd-7e1e-46f5-80ba-b709ad752baa)
+
