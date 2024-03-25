@@ -46,4 +46,10 @@ My router / firewall connecting my network segments to WAN has been removed, my 
 ***
 Keypair for passwordless login
 
+- on wks01
+`ssh-keygen -t ed25519`
+- transfer public key to nginx linux device, add the public key to /home/champuser/.ssh/authorized_keys
+- ssh from wks01 to nginx-kevin without a password 
+![image](https://github.com/RigPig/SEC-350/assets/90580134/597a1cc0-64e8-4afc-ae65-9365458ab7e5)
+
 
