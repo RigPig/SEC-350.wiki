@@ -15,6 +15,7 @@ My router / firewall connecting my network segments to WAN has been removed, my 
 `set system name-server '10.0.17.2'`
 
 - Set rip routing
+
 `set protocols rip interface eth2`
 
 `set protocols rip network '172.16.50.0/29'`
