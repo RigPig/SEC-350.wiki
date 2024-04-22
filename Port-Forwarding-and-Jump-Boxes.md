@@ -39,8 +39,9 @@ Web Server NAT rule:
 `set nat destination rule 10 translation port 80`
 `set nat destination rule 10 description HTTP->WEB01`
 
-### Problem with traveler
+### Problem with traveler / reflection
 - Traveler can't access inside my network and devices in my network can't access traveler from any segment. Traveler is pretty much just floating outside  my WAN without the ability to perform its functionality. traceroute showed packets dropped at the interfaces of the firewall and even with the right NAT and firewall rules SSH is not being allowed. 
+- Thinking about this scenario, the environment is functional except it can not be managed remotely because of my problems with traveler. 
 
 - Wazuh Agent on Jump
 I ran the basic curl command to get the wazuh agent package on Jump and it connects to my wazuh server.
