@@ -12,21 +12,21 @@ Traveler network settings
 
 ## port forwarding and firewall adjustments 
 I needed to add rules so that traveler can really perform its functionality of an administrator that needs remote and secure access to the network. Specific rules needed to be added
-`set service ssh listen-address 172.16.150.2
-set nat destination rule 20 destination port 22
-set nat destination rule 20 inbound-interface eth0
-set nat destination rule 20 protocol tcp
-set nat destination rule 20 translation address 172.16.50.4
-set nat destination rule 20 translation port 22
-set nat destination rule 20 description WAN->JUMP
-set firewall name WAN-to-DMZ rule 20 action 'accept'
-set firewall name WAN-to-DMZ rule 20 description 'Allow SSH from WAN to DMZ'
-set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'
-set firewall name WAN-to-DMZ rule 20 destination port 22
-set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
-set nat destination rule 10 destination port 80
-set nat destination rule 10 inbound-interface eth0
-set nat destination rule 10 protocol tcp
-set nat destination rule 10 translation address 172.16.50.3
-set nat destination rule 10 translation port 80
-set nat destination rule 10 description HTTP->WEB01`
+`set service ssh listen-address 172.16.150.2`
+`set nat destination rule 20 destination port 22`
+`set nat destination rule 20 inbound-interface eth0`
+`set nat destination rule 20 protocol tcp`
+`set nat destination rule 20 translation address 172.16.50.4`
+`set nat destination rule 20 translation port 22`
+`set nat destination rule 20 description WAN->JUMP`
+`set firewall name WAN-to-DMZ rule 20 action 'accept'`
+`set firewall name WAN-to-DMZ rule 20 description 'Allow SSH from WAN to DMZ'`
+`set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'`
+`set firewall name WAN-to-DMZ rule 20 destination port 22`
+`set firewall name WAN-to-DMZ rule 20 protocol 'tcp'`
+`set nat destination rule 10 destination port 80`
+`set nat destination rule 10 inbound-interface eth0`
+`set nat destination rule 10 protocol tcp`
+`set nat destination rule 10 translation address 172.16.50.3`
+`set nat destination rule 10 translation port 80`
+`set nat destination rule 10 description HTTP->WEB01`
